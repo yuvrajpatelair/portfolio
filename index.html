@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#050505" />
+  <title>Yuvraj Patel — Computer Science &amp; AI/ML Undergraduate</title>
+  <meta
+    name="description"
+    content="Personal developer portfolio of Yuvraj Patel — Computer Science & AI/ML Undergraduate at Newton School of Technology (SMRU), Hacktoberfest Hackathon Winner, and Open-Source Contributor."
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Pure-CSS Skip Intro Control (Checkbox + Accessible Sibling Button) -->
+  <input
+    type="checkbox"
+    id="skip-intro"
+    class="skip-intro-checkbox"
+    aria-label="Skip opening intro animation"
+  />
+  <label for="skip-intro" class="skip-intro-btn">
+    <span>Skip Intro</span>
+    <span aria-hidden="true">&rarr;</span>
+  </label>
+
+  <!-- Fixed Minimalist Navigation -->
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#home" class="brand-mark" aria-label="Yuvraj Patel — Back to top">
+        <span class="brand-first">YUVRAJ</span>
+        <span class="brand-last">PATEL</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <a
+        href="#mobile-menu"
+        class="mobile-menu-trigger"
+        aria-label="Open navigation menu"
+      >
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+      </a>
+    </nav>
+  </header>
+
+  <!-- Pure CSS Mobile Drawer Menu via :target -->
+  <div id="mobile-menu" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+    <a href="#home" class="mobile-drawer-close" aria-label="Close navigation menu">
+      <span></span>
+      <span></span>
+    </a>
+    <nav aria-label="Mobile navigation links">
+      <ul class="mobile-drawer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <!-- ==================== 1. HERO SECTION & TIMED CSS PRELOADER ==================== -->
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <!-- Stage 1 & 2/3 Ambient Spotlight + Impact Flash Glow -->
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="intro-spotlight" aria-hidden="true"></div>
+      <div class="intro-flash" aria-hidden="true"></div>
+      <div class="hero-specks" aria-hidden="true"></div>
+
+      <!-- Stage 2, 3 & 4 Mechanical Intro Shapes: Falling Ball & Rotating Exclamation Stem -->
+      <div class="intro-shapes" aria-hidden="true">
+        <div class="intro-exclamation-rig">
+          <div class="intro-bar"></div>
+          <div class="intro-dot"></div>
+        </div>
+      </div>
+
+      <!-- Stage 8: Multi-Layer Monochrome Dotted Halftone Portrait Reveal -->
+      <div class="hero-portrait-stage" aria-hidden="true">
+        <!-- Scatter Layer A & B create pure-CSS converging dot-cluster illusion before sharp lock-in -->
+        <div class="portrait-scatter portrait-scatter--a">
+          <img
+            src="assets/images/yuvraj.webp"
+            alt=""
+            class="portrait-scatter-img"
+            width="1124"
+            height="1500"
+            decoding="sync"
+          />
+        </div>
+        <div class="portrait-scatter portrait-scatter--b">
+          <img
+            src="assets/images/yuvraj.webp"
+            alt=""
+            class="portrait-scatter-img"
+            width="1124"
+            height="1500"
+            decoding="sync"
+          />
+        </div>
+
+        <!-- Primary High-Definition Halftone Portrait -->
+        <div class="hero-portrait-halftone">
+          <img
+            src="assets/images/yuvraj.webp"
+            alt="Monochrome halftone dotted portrait of Yuvraj Patel wearing glasses and a suit"
+            class="hero-portrait-img"
+            width="1124"
+            height="1500"
+            decoding="sync"
+            fetchpriority="high"
+          />
+          <div class="hero-portrait-dot-screen"></div>
+        </div>
+      </div>
+
+      <div class="hero-content">
+        <!-- Unified Hero Headline: Assembles YUVRAJ (Stage 4-5) -> Morphs Left-to-Right into PORTFOLIO (Stage 6) -> Moves to Lower-Middle (Stage 7) -->
+        <h1 id="hero-title" class="hero-title" aria-label="Portfolio">
+          <span class="hero-word">
+            <span class="char-slot slot-1">
+              <span class="char-old metallic-glyph" aria-hidden="true">Y</span>
+              <span class="char-new metallic-glyph">P</span>
+            </span>
+            <span class="char-slot slot-2">
+              <span class="char-old metallic-glyph" aria-hidden="true">U</span>
+              <span class="char-new metallic-glyph">O</span>
+            </span>
+            <span class="char-slot slot-3">
+              <span class="char-old metallic-glyph" aria-hidden="true">V</span>
+              <span class="char-new metallic-glyph">R</span>
+            </span>
+            <span class="char-slot slot-4">
+              <span class="char-old metallic-glyph" aria-hidden="true">R</span>
+              <span class="char-new metallic-glyph">T</span>
+            </span>
+            <span class="char-slot slot-5">
+              <span class="char-old metallic-glyph" aria-hidden="true">A</span>
+              <span class="char-new metallic-glyph">F</span>
+            </span>
+            <span class="char-slot slot-6">
+              <span class="char-old metallic-glyph" aria-hidden="true">J</span>
+              <span class="char-new metallic-glyph">O</span>
+            </span>
+            <span class="char-slot slot-7">
+              <span class="char-append metallic-glyph">L</span>
+            </span>
+            <span class="char-slot slot-8">
+              <span class="char-append metallic-glyph">I</span>
+            </span>
+            <span class="char-slot slot-9">
+              <span class="char-append metallic-glyph">O</span>
+            </span>
+          </span>
+        </h1>
+
+        <div class="hero-bottom-bar">
+          <div class="hero-role-block">
+            <p class="hero-headline">
+              <strong>Computer Science &amp; AI/ML</strong>
+              <span class="hero-headline-italic">Undergraduate</span>
+            </p>
+            <ul class="hero-identities" aria-label="Professional identity">
+              <li>AI/ML Developer</li>
+              <li>Hackathon Winner</li>
+              <li>Open-Source Contributor</li>
+            </ul>
+            <p class="hero-subcopy">
+              Building practical software, experimenting with AI, contributing to open source, and turning ideas into meaningful products.
+            </p>
+          </div>
+
+          <div class="hero-actions-block">
+            <div class="hero-cta-group">
+              <a href="#projects" class="btn-primary">
+                <span>Explore My Work</span>
+                <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                </svg>
+              </a>
+              <a href="#contact" class="btn-secondary">
+                <span>Get In Touch</span>
+              </a>
+            </div>
+
+            <div class="hero-socials" aria-label="Direct links">
+              <a
+                href="https://github.com/yuvrajpatelair"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="icon-pill"
+                aria-label="Yuvraj Patel on GitHub"
+                title="GitHub"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/yuvraj-patel-398879424/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="icon-pill"
+                aria-label="Yuvraj Patel on LinkedIn"
+                title="LinkedIn"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect x="2" y="9" width="4" height="12" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+              </a>
+              <a
+                href="https://codeforces.com/profile/ALLMOT2008"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="icon-pill"
+                aria-label="Yuvraj Patel on Codeforces"
+                title="Codeforces"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="10" width="4.5" height="10" rx="1" />
+                  <rect x="9.75" y="4" width="4.5" height="16" rx="1" />
+                  <rect x="16.5" y="12.5" width="4.5" height="7.5" rx="1" />
+                </svg>
+              </a>
+              <a
+                href="mailto:yuvrajpatelair@gmail.com"
+                class="icon-pill"
+                aria-label="Email Yuvraj Patel at yuvrajpatelair@gmail.com"
+                title="Email"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 8l9 6 9-6M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. ABOUT ME SECTION ==================== -->
+    <section id="about" class="section-about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-heading-col">
+            <span class="eyebrow">About me</span>
+            <h2 id="about-heading" class="display-intro">
+              <span class="text-gradient">Intro</span>
+            </h2>
+          </div>
+
+          <div class="glass-card about-card">
+            <p class="about-paragraph">
+              I&rsquo;m <strong>Yuvraj Patel</strong>, an undergraduate studying
+              <strong>Computer Science &amp; AI/ML</strong> at
+              <strong>Newton School of Technology (SMRU)</strong>, Hyderabad campus.
+              I enjoy building practical software from scratch, diving into unfamiliar technologies, and exploring how applied AI tools like local speech transcription and language models can solve everyday problems.
+            </p>
+            <p class="about-paragraph">
+              Outside coursework, I spend time contributing to existing <strong>open-source codebases</strong>&mdash;improving accessibility, input validation, and automated Playwright regression suites&mdash;and collaborating in <strong>hackathons</strong> where rapid prototyping meets real-world problem solving.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Marquee Strip (Echoing reference "THE STACK" band) -->
+      <div class="marquee-band">
+        <div class="marquee-header">
+          <span class="eyebrow">Interests &amp; Core Focus</span>
+          <span class="marquee-rule" aria-hidden="true"></span>
+        </div>
+
+        <ul class="sr-only">
+          <li>Software Development</li>
+          <li>Artificial Intelligence</li>
+          <li>Open Source</li>
+          <li>Web Development</li>
+          <li>Competitive Programming</li>
+        </ul>
+
+        <div class="marquee-rows" aria-hidden="true">
+          <div class="marquee-row">
+            <div class="marquee-track">
+              <span class="marquee-pill"><span class="pill-dot"></span>Software Development</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Artificial Intelligence</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Open Source</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Web Development</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Competitive Programming</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Software Development</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Artificial Intelligence</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Open Source</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Web Development</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Competitive Programming</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Software Development</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Artificial Intelligence</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Open Source</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Web Development</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Competitive Programming</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Software Development</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Artificial Intelligence</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Open Source</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Web Development</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Competitive Programming</span>
+            </div>
+          </div>
+
+          <div class="marquee-row">
+            <div class="marquee-track marquee-track--reverse">
+              <span class="marquee-pill"><span class="pill-dot"></span>Python</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>JavaScript</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>HTML and CSS</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Gemma &amp; LM Studio</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Git &amp; GitHub</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Python</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>JavaScript</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>HTML and CSS</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Gemma &amp; LM Studio</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Git &amp; GitHub</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Python</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>JavaScript</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>HTML and CSS</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Gemma &amp; LM Studio</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Git &amp; GitHub</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Python</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>JavaScript</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>HTML and CSS</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Gemma &amp; LM Studio</span>
+              <span class="marquee-pill"><span class="pill-dot"></span>Git &amp; GitHub</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. ACHIEVEMENTS SECTION ==================== -->
+    <section id="achievements" class="section-achievements" aria-labelledby="achievements-heading">
+      <div class="container">
+        <div class="section-header-right">
+          <span class="eyebrow">Milestones &amp; Recognition</span>
+          <h2 id="achievements-heading" class="display-section text-right">
+            <span class="text-gradient display-line">RECENT</span>
+            <span class="display-line">
+              <span class="text-gradient">WINS &amp;</span>
+              <span class="serif-accent">milestones</span>
+            </span>
+          </h2>
+        </div>
+      </div>
+
+      <div class="ledger-list">
+        <!-- 01. Hacktoberfest Hackathon Winner -->
+        <details class="ledger-row" open>
+          <summary class="ledger-summary">
+            <span class="ledger-left">
+              <span class="ledger-index">01</span>
+              <span class="ledger-title-wrap">
+                <span class="ledger-title">Hacktoberfest Hackathon Winner</span>
+                <span class="ledger-meta">November 2026 &middot; Team Lead &middot; First Hackathon</span>
+              </span>
+            </span>
+            <span class="ledger-right">
+              <span class="ledger-badge">2 Winning Tracks</span>
+              <svg class="ledger-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </span>
+          </summary>
+
+          <div class="ledger-body">
+            <div class="ledger-body-grid">
+              <p class="ledger-desc">
+                Led a team in my very first hackathon to build a local-first meeting recording, transcription, and AI summarization workflow, winning two category tracks.
+              </p>
+              <ul class="ledger-bullets">
+                <li><strong>Open-Source AI Track Winner</strong> &mdash; Built around local Whisper Turbo &amp; open model tooling.</li>
+                <li><strong>Best Use of Gemma Track Winner</strong> &mdash; Powered structured meeting summaries via Gemma through LM Studio.</li>
+              </ul>
+            </div>
+          </div>
+        </details>
+
+        <!-- 02. Other Participation -->
+        <details class="ledger-row" open>
+          <summary class="ledger-summary">
+            <span class="ledger-left">
+              <span class="ledger-index">02</span>
+              <span class="ledger-title-wrap">
+                <span class="ledger-title">Hackathons &amp; Campus Initiatives</span>
+                <span class="ledger-meta">2026 &middot; Active Participation</span>
+              </span>
+            </span>
+            <span class="ledger-right">
+              <span class="ledger-badge">Community &amp; Events</span>
+              <svg class="ledger-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </span>
+          </summary>
+
+          <div class="ledger-body">
+            <div class="ledger-body-grid">
+              <p class="ledger-desc">
+                Actively participating in national, community, and campus engineering events to collaborate, learn fast under constraints, and contribute to student tech initiatives.
+              </p>
+              <ul class="ledger-bullets">
+                <li><strong>Smart India Hackathon 2026</strong> &mdash; Participated in ideation and problem-solving collaboration.</li>
+                <li><strong>MLH Hackathon Events</strong> &mdash; Participated in Major League Hacking community sprints.</li>
+                <li><strong>Internship Student Committee</strong> &mdash; Submitted application to support student-industry initiatives.</li>
+              </ul>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ==================== 4. FEATURED PROJECTS SECTION ==================== -->
+    <section id="projects" class="section-projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="projects-header">
+          <div>
+            <span class="eyebrow">Portfolio</span>
+            <h2 id="projects-heading" class="display-section">
+              <span class="text-gradient">Selected</span>
+              <span class="serif-accent">work</span>
+            </h2>
+          </div>
+          <p class="projects-intro">
+            Hackathon builds, open-source contributions, system architecture designs, and web applications focused on practical engineering.
+          </p>
+        </div>
+
+        <!-- Flagship Alternating Showcases (Projects 01–03) -->
+        <div class="showcase-list">
+          <!-- Project 01 -->
+          <article class="showcase-item">
+            <div class="showcase-visual" aria-hidden="true">
+              <div class="mockup-frame mockup-meeting">
+                <div class="mockup-bar">
+                  <span class="mockup-dots"><i></i><i></i><i></i></span>
+                  <span class="mockup-label">LOCAL AI PIPELINE &middot; WHISPER TURBO + GEMMA</span>
+                </div>
+                <div class="mockup-body">
+                  <div class="mockup-pipeline">
+                    <div class="pipe-node">
+                      <span class="pipe-tag">CAPTURE</span>
+                      <strong>Browser Extension</strong>
+                      <span>Live Tab &amp; Mic Stream</span>
+                    </div>
+                    <span class="pipe-arrow">&rarr;</span>
+                    <div class="pipe-node pipe-node--accent">
+                      <span class="pipe-tag">TRANSCRIBE</span>
+                      <strong>Whisper Turbo</strong>
+                      <span>Timestamps + Diarization</span>
+                    </div>
+                    <span class="pipe-arrow">&rarr;</span>
+                    <div class="pipe-node">
+                      <span class="pipe-tag">SUMMARIZE</span>
+                      <strong>Gemma &middot; LM Studio</strong>
+                      <span>Action Items &amp; Notes</span>
+                    </div>
+                  </div>
+                  <div class="mockup-log">
+                    <div class="log-row"><span class="log-time">00:14</span><span class="log-speaker">Speaker 01</span><span>Finalize Whisper Turbo local chunking</span></div>
+                    <div class="log-row"><span class="log-time">01:08</span><span class="log-speaker">Speaker 02</span><span>Route transcript to Gemma via LM Studio</span></div>
+                    <div class="log-row"><span class="log-time">SUMMARY</span><span class="log-speaker">Action</span><span>Dashboard renders timestamped takeaways</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="showcase-content">
+              <div class="project-meta-row">
+                <span class="project-num">01</span>
+                <span class="project-cat">Hackathon Project</span>
+              </div>
+              <h3 class="project-title">
+                MEETING AUDIO RECORDER &amp; <span class="serif-accent">ai</span> SUMMARIZER
+              </h3>
+              <p class="project-desc">
+                A privacy-focused meeting assistant that records meeting audio, generates timestamped transcripts with speaker differentiation using local Whisper Turbo, and produces structured AI-generated summaries using Gemma through LM Studio.
+              </p>
+              <ul class="project-features">
+                <li>Browser extension audio capture paired with a web review dashboard</li>
+                <li>Local timestamped transcription &amp; speaker differentiation via Whisper Turbo</li>
+                <li>On-device AI summary generation powered by Gemma via LM Studio</li>
+              </ul>
+              <ul class="tech-pills" aria-label="Technologies used">
+                <li>Browser Extension</li>
+                <li>Web Dashboard</li>
+                <li>Whisper Turbo</li>
+                <li>Gemma</li>
+                <li>LM Studio</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 02 -->
+          <article class="showcase-item showcase-item--reverse">
+            <div class="showcase-visual" aria-hidden="true">
+              <div class="mockup-frame mockup-oss">
+                <div class="mockup-bar">
+                  <span class="mockup-dots"><i></i><i></i><i></i></span>
+                  <span class="mockup-label">OPEN SOURCE &middot; NST-SMRU-OS / FOCUS-STREAK</span>
+                </div>
+                <div class="mockup-body">
+                  <div class="oss-checklist">
+                    <div class="oss-row"><span class="oss-check">&#10003;</span><span>Task notes functionality &amp; persistence</span></div>
+                    <div class="oss-row"><span class="oss-check">&#10003;</span><span>Client-side storage validation guards</span></div>
+                    <div class="oss-row"><span class="oss-check">&#10003;</span><span>Keyboard navigation &amp; focus management</span></div>
+                    <div class="oss-row"><span class="oss-check">&#10003;</span><span>Settings feedback layout improvements</span></div>
+                    <div class="oss-row"><span class="oss-check">&#10003;</span><span>Automated regression testing coverage</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="showcase-content">
+              <div class="project-meta-row">
+                <span class="project-num">02</span>
+                <span class="project-cat">Open Source</span>
+              </div>
+              <h3 class="project-title">
+                FOCUS <span class="serif-accent">streak</span>
+              </h3>
+              <p class="project-desc">
+                Contributed production feature improvements, accessibility enhancements, and quality checks to the open-source Focus-Streak productivity application under nst-smru-os.
+              </p>
+              <ul class="project-features">
+                <li>Implemented task notes functionality and storage validation</li>
+                <li>Improved keyboard accessibility, focus management, and settings feedback layout</li>
+                <li>Added automated regression testing to guard existing workflows</li>
+              </ul>
+              <ul class="tech-pills" aria-label="Areas of contribution">
+                <li>Open Source</li>
+                <li>Accessibility</li>
+                <li>Focus Management</li>
+                <li>Storage Validation</li>
+                <li>Regression Testing</li>
+              </ul>
+              <div class="project-links">
+                <a
+                  href="https://github.com/nst-smru-os/Focus-Streak"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-primary btn-sm"
+                >
+                  <span>Repository</span>
+                  <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03 -->
+          <article class="showcase-item">
+            <div class="showcase-visual" aria-hidden="true">
+              <div class="mockup-frame mockup-oss">
+                <div class="mockup-bar">
+                  <span class="mockup-dots"><i></i><i></i><i></i></span>
+                  <span class="mockup-label">10-TASK ISSUE SERIES &middot; PLAYWRIGHT + WEB</span>
+                </div>
+                <div class="mockup-body">
+                  <div class="oss-metrics">
+                    <div class="oss-stat">
+                      <strong>10</strong>
+                      <span>Sequential Issues</span>
+                    </div>
+                    <div class="oss-stat">
+                      <strong>E2E</strong>
+                      <span>Playwright Tests</span>
+                    </div>
+                    <div class="oss-stat">
+                      <strong>A11y</strong>
+                      <span>Responsive &amp; Docs</span>
+                    </div>
+                  </div>
+                  <div class="oss-checklist">
+                    <div class="oss-row"><span class="oss-check">&#10003;</span><span>HTML, CSS &amp; JavaScript bug fixes</span></div>
+                    <div class="oss-row"><span class="oss-check">&#10003;</span><span>End-to-end Playwright &amp; regression verification</span></div>
+                    <div class="oss-row"><span class="oss-check">&#10003;</span><span>Accessibility, responsive layout &amp; docs</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="showcase-content">
+              <div class="project-meta-row">
+                <span class="project-num">03</span>
+                <span class="project-cat">Open Source / Coursework</span>
+              </div>
+              <h3 class="project-title">
+                LEARNING <span class="serif-accent">area</span>
+              </h3>
+              <p class="project-desc">
+                Completed a structured 10-task engineering issue series spanning front-end fixes, accessibility compliance, end-to-end Playwright verification, and project documentation.
+              </p>
+              <ul class="project-features">
+                <li>Resolved HTML, CSS, and JavaScript bugs alongside responsive design improvements</li>
+                <li>Implemented accessibility fixes and technical documentation updates</li>
+                <li>Authored Playwright end-to-end and regression test suites</li>
+              </ul>
+              <ul class="tech-pills" aria-label="Technologies and practices">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Playwright E2E</li>
+                <li>Accessibility</li>
+                <li>Regression Testing</li>
+              </ul>
+              <div class="project-links">
+                <a
+                  href="https://github.com/yuvrajpatelair/learning-area"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-primary btn-sm"
+                >
+                  <span>My Fork</span>
+                  <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                  </svg>
+                </a>
+                <a
+                  href="https://github.com/S-AI-Final-Projects-SMRU/learning-area"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-secondary btn-sm"
+                >
+                  <span>Original Repo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Additional Web Projects & System Concepts (Projects 04–05) -->
+        <div class="projects-subhead">
+          <span class="eyebrow">Web Builds &amp; Concepts</span>
+          <span class="marquee-rule" aria-hidden="true"></span>
+        </div>
+
+        <div class="compact-projects-grid">
+          <!-- Project 04 -->
+          <article class="compact-card">
+            <div class="compact-card-top">
+              <span class="project-num">04</span>
+              <span class="project-cat">Web Development</span>
+            </div>
+            <h3 class="compact-title">Interactive Quiz Game</h3>
+            <p class="compact-desc">
+              A multiple-choice web quiz application featuring dynamic question rendering, live score tracking, answer validation, and structured question navigation.
+            </p>
+            <ul class="compact-features">
+              <li>Dynamic question rendering &amp; step navigation</li>
+              <li>Instant answer validation &amp; score tracking</li>
+            </ul>
+            <ul class="tech-pills" aria-label="Technologies used">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+          </article>
+
+          <!-- Project 05 -->
+          <article class="compact-card">
+            <div class="compact-card-top">
+              <span class="project-num">05</span>
+              <span class="project-cat">Startup / Innovation</span>
+            </div>
+            <h3 class="compact-title">Student Proof-of-Work Platform <span class="status-tag">Concept</span></h3>
+            <p class="compact-desc">
+              An EdTech startup concept connecting students directly with real company projects through AI-assisted assessment, mentor verification, and industry-relevant proof of work.
+            </p>
+            <ul class="compact-features">
+              <li>AI-assisted project evaluation &amp; mentor verification</li>
+              <li>Portfolio-ready industry proof of work</li>
+            </ul>
+            <ul class="tech-pills" aria-label="Focus areas">
+              <li>EdTech Startup Concept</li>
+              <li>AI Assessment</li>
+              <li>Mentor Verification</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. TECHNICAL SKILLS SECTION ==================== -->
+    <section id="skills" class="section-skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="skills-layout">
+          <div class="skills-intro-col">
+            <div class="glass-card skills-summary-card">
+              <span class="eyebrow">Capabilities</span>
+              <h2 id="skills-heading" class="skills-display-title">
+                <span class="text-gradient">Technical</span>
+                <span class="serif-accent">toolkit</span>
+              </h2>
+              <p class="skills-summary-copy">
+                Practical foundations across systems programming, modern web interfaces, local AI tooling, developer workflows, and core computer science.
+              </p>
+            </div>
+          </div>
+
+          <div class="skills-grid">
+            <article class="skill-panel">
+              <div class="skill-panel-header">
+                <span class="skill-num">01</span>
+                <h3 class="skill-cat-title">Programming</h3>
+              </div>
+              <ul class="skill-tags">
+                <li>Python</li>
+                <li>JavaScript</li>
+                <li>Bash</li>
+              </ul>
+            </article>
+
+            <article class="skill-panel">
+              <div class="skill-panel-header">
+                <span class="skill-num">02</span>
+                <h3 class="skill-cat-title">Web Development</h3>
+              </div>
+              <ul class="skill-tags">
+                <li>HTML</li>
+                <li>CSS</li>
+              </ul>
+            </article>
+
+            <article class="skill-panel">
+              <div class="skill-panel-header">
+                <span class="skill-num">03</span>
+                <h3 class="skill-cat-title">AI / ML</h3>
+              </div>
+              <ul class="skill-tags">
+                <li>Machine Learning</li>
+                <li>Generative AI</li>
+                <li>LLMs</li>
+                <li>Gemma</li>
+                <li>Whisper</li>
+                <li>LM Studio</li>
+              </ul>
+            </article>
+
+            <article class="skill-panel">
+              <div class="skill-panel-header">
+                <span class="skill-num">04</span>
+                <h3 class="skill-cat-title">Tools</h3>
+              </div>
+              <ul class="skill-tags">
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>VS Code</li>
+                <li>Linux CLI</li>
+                <li>macOS CLI</li>
+              </ul>
+            </article>
+
+            <article class="skill-panel skill-panel--wide">
+              <div class="skill-panel-header">
+                <span class="skill-num">05</span>
+                <h3 class="skill-cat-title">Computer Science</h3>
+              </div>
+              <ul class="skill-tags">
+                <li>Object-Oriented Programming</li>
+                <li>Data Structures</li>
+                <li>Algorithms</li>
+                <li>Competitive Programming</li>
+                <li>Discrete Mathematics</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. EDUCATION SECTION ==================== -->
+    <section id="education" class="section-education" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <span class="eyebrow">Academic Background</span>
+            <h2 id="education-heading" class="display-section">
+              <span class="text-gradient">Education</span>
+              <span class="serif-accent">&amp; study</span>
+            </h2>
+          </div>
+          <p class="projects-intro">
+            Undergraduate Computer Science &amp; AI/ML studies paired with focused self-paced coursework in machine learning and generative AI.
+          </p>
+        </div>
+
+        <div class="education-grid">
+          <article class="glass-card edu-card edu-card--primary">
+            <div class="edu-top">
+              <span class="edu-badge">Undergraduate Program</span>
+              <span class="edu-location">Hyderabad Campus</span>
+            </div>
+            <h3 class="edu-school">Newton School of Technology (SMRU)</h3>
+            <p class="edu-degree">Four-Year Undergraduate Program in Computer Science &amp; AI/ML</p>
+
+            <div class="edu-subblock">
+              <h4 class="edu-subtitle">Relevant Coursework</h4>
+              <ul class="tech-pills">
+                <li>Python</li>
+                <li>Linux CLI &amp; Bash</li>
+                <li>Git &amp; GitHub</li>
+                <li>HTML, CSS &amp; JavaScript</li>
+                <li>Discrete Mathematics</li>
+                <li>Applied Physics I</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="glass-card edu-card">
+            <div class="edu-top">
+              <span class="edu-badge">Additional Learning</span>
+              <span class="edu-location">DeepLearning.AI</span>
+            </div>
+            <h3 class="edu-school">Machine Learning &amp; Generative AI</h3>
+            <p class="edu-degree">Foundational ML engineering &amp; LLM architecture modules</p>
+
+            <div class="edu-subblock">
+              <h4 class="edu-subtitle">Completed Study Modules</h4>
+              <ul class="edu-list">
+                <li>Supervised Machine Learning</li>
+                <li>Structuring Machine Learning Projects</li>
+                <li>Sequence Models</li>
+                <li>Generative AI with LLMs</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. CONTACT SECTION ==================== -->
+    <section id="contact" class="section-contact" aria-labelledby="contact-heading">
+      <div class="contact-atmosphere" aria-hidden="true"></div>
+
+      <div class="container contact-inner">
+        <div class="contact-grid">
+          <div class="contact-left">
+            <div class="availability-pill">
+              <span class="status-dot-wrap" aria-hidden="true">
+                <span class="status-dot-halo"></span>
+                <span class="status-dot"></span>
+              </span>
+              <span>Open to projects &amp; collaborations</span>
+            </div>
+
+            <h2 id="contact-heading" class="contact-heading">
+              <span class="text-gradient">Have an Interesting Idea?</span>
+              <span class="contact-subhead">Let&rsquo;s Build Something.</span>
+            </h2>
+
+            <p class="contact-copy">
+              Always glad to connect over software engineering, applied AI experiments, open-source contributions, or hackathon collaborations.
+            </p>
+
+            <div class="contact-actions">
+              <a href="mailto:yuvrajpatelair@gmail.com" class="btn-primary">
+                <span>Send an Email</span>
+                <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l9 6 9-6M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z" />
+                </svg>
+              </a>
+              <a
+                href="https://github.com/yuvrajpatelair"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-secondary"
+              >
+                <span>GitHub Profile</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-right">
+            <div class="contact-panel">
+              <a href="mailto:yuvrajpatelair@gmail.com" class="contact-row">
+                <span class="contact-row-text">
+                  <span class="contact-row-label">Email</span>
+                  <span class="contact-row-value break-all">yuvrajpatelair@gmail.com</span>
+                </span>
+                <svg class="contact-row-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M8 7h9v9" />
+                </svg>
+              </a>
+
+              <a href="mailto:yuvraj.patel@smru.in" class="contact-row">
+                <span class="contact-row-text">
+                  <span class="contact-row-label">Education Email</span>
+                  <span class="contact-row-value break-all">yuvraj.patel@smru.in</span>
+                </span>
+                <svg class="contact-row-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M8 7h9v9" />
+                </svg>
+              </a>
+
+              <a
+                href="https://github.com/yuvrajpatelair"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-row"
+              >
+                <span class="contact-row-text">
+                  <span class="contact-row-label">GitHub</span>
+                  <span class="contact-row-value">github.com/yuvrajpatelair</span>
+                </span>
+                <svg class="contact-row-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M8 7h9v9" />
+                </svg>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/yuvraj-patel-398879424/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-row"
+              >
+                <span class="contact-row-text">
+                  <span class="contact-row-label">LinkedIn</span>
+                  <span class="contact-row-value break-all">linkedin.com/in/yuvraj-patel-398879424</span>
+                </span>
+                <svg class="contact-row-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M8 7h9v9" />
+                </svg>
+              </a>
+
+              <a
+                href="https://codeforces.com/profile/ALLMOT2008"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-row"
+              >
+                <span class="contact-row-text">
+                  <span class="contact-row-label">Codeforces</span>
+                  <span class="contact-row-value break-all">codeforces.com/profile/ALLMOT2008</span>
+                </span>
+                <svg class="contact-row-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M8 7h9v9" />
+                </svg>
+              </a>
+
+              <div class="contact-row contact-row--static">
+                <span class="contact-row-text">
+                  <span class="contact-row-label">Based At</span>
+                  <span class="contact-row-value">Newton School of Technology (SMRU), Hyderabad</span>
+                </span>
+              </div>
+
+              <div class="contact-row-elsewhere">
+                <p class="contact-row-label">Elsewhere</p>
+                <div class="elsewhere-icons">
+                  <a
+                    href="https://github.com/yuvrajpatelair"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="icon-pill"
+                    aria-label="GitHub profile"
+                    title="GitHub"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                    </svg>
+                  </a>
+                  <a
+                    href="https://www.linkedin.com/in/yuvraj-patel-398879424/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="icon-pill"
+                    aria-label="LinkedIn profile"
+                    title="LinkedIn"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                      <rect x="2" y="9" width="4" height="12" />
+                      <circle cx="4" cy="4" r="2" />
+                    </svg>
+                  </a>
+                  <a
+                    href="https://codeforces.com/profile/ALLMOT2008"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="icon-pill"
+                    aria-label="Codeforces profile"
+                    title="Codeforces"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="3" y="10" width="4.5" height="10" rx="1" />
+                      <rect x="9.75" y="4" width="4.5" height="16" rx="1" />
+                      <rect x="16.5" y="12.5" width="4.5" height="7.5" rx="1" />
+                    </svg>
+                  </a>
+                  <a
+                    href="mailto:yuvrajpatelair@gmail.com"
+                    class="icon-pill"
+                    aria-label="Send email"
+                    title="Email"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M3 8l9 6 9-6M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <p>&copy; 2026 Yuvraj Patel. Crafted with semantic HTML5 &amp; CSS3.</p>
+          <nav aria-label="Footer navigation" class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#achievements">Achievements</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
+          </nav>
+        </div>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
